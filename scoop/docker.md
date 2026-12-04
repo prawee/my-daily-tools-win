@@ -1,4 +1,6 @@
-# How to install `Docker Desktop` with scoop
+# How to install Docker binaries with Scoop
+
+This installs the Docker CLI and the Windows-container daemon, not Docker Desktop. It does not set up a Linux-container backend. The `desktop-linux` examples in [docker/build.md](../docker/build.md) and [docker/buildx.md](../docker/buildx.md) require Docker Desktop configured for Linux containers, or another suitable Linux Docker engine.
 
 ## Searching
 ```bash
@@ -49,7 +51,17 @@ Docker version 28.1.1, build 4eba377
 PS C:\>
 ```
 
-## Fix
-```bash
-wsl --update
+## Using Linux containers on Windows
+
+Follow the [official Docker Desktop installation guide](https://docs.docker.com/desktop/setup/install/windows-install/) to install Docker Desktop and configure its WSL 2 backend, then start Docker Desktop and select Linux containers.
+
+`wsl --update` only updates WSL; it does not install Docker Desktop or configure a Docker engine.
+
+Verify that the client can reach a running engine:
+
+```powershell
+docker version
+docker info --format '{{.OSType}}'
 ```
+
+`docker version` should include both Client and Server sections. For the Linux-container build examples, the second command must report `linux`. `docker --version` alone verifies only the CLI installation.

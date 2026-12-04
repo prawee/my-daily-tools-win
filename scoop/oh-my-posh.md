@@ -122,6 +122,10 @@ Unlinking ~\scoop\apps\oh-my-posh\current
 PS C:\>
 ```
 
-```bash
-PS C:\> rm -rf C:\Users\Admin\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+Open the profile in the PowerShell edition where you configured Oh My Posh:
+
+```powershell
+notepad $PROFILE
 ```
+
+Remove only the `oh-my-posh init ... | Invoke-Expression` statement, then save the file and restart the terminal. Keep all other profile customizations; do not delete the entire profile. If you configured multiple PowerShell editions or hosts, repeat this in each affected profile.

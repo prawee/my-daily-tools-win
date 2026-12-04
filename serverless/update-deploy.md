@@ -1,7 +1,7 @@
 # How to configure node version and re-deploy
 
 ## Update `serverless.yml` configure with node from `nodejs18.x` to `nodejs22.x`
-```bash
+```yaml
 org: prawee
 app: greet
 service: greet
@@ -18,7 +18,7 @@ functions:
       - httpApi:
           path: /
           method: get
-``
+```
 
 ## Re deploy
 ```bash

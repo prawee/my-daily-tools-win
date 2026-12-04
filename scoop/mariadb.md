@@ -56,14 +56,25 @@ or run following command as administrator to register MariaDB as a service. See:
 
 mysql_install_db --service=MariaDB --password=NewRootPassword
 
-To stop and/or delete the Service run 'sc stop MariaDB' and 'sc delete MariaDB'.
+To stop and/or delete the Service in an elevated PowerShell, run 'sc.exe stop MariaDB' and 'sc.exe delete MariaDB'.
 PS C:\>
 ```
 
-## Try to console
-### Start database first
-```bash
-PS C:\> mysqld --console   
+## Secure the local development database
+
+Scoop initializes this database with a blank root password. Secure it before normal use. The service-registration command in the installer notes is an alternative setup path, not a command to rerun against an existing data directory.
+
+### Start with loopback access only
+
+Keep this process running in one terminal. Use the bind option on every start, or persist `bind-address=127.0.0.1` under `[mysqld]` in the server configuration before using a service. Do not expose the blank-password database to the network.
+
+```powershell
+mysqld --console --bind-address=127.0.0.1
+```
+
+The following is historical output from an unrestricted start, not the expected listener configuration for the command above. A secured local start should listen on `127.0.0.1`, not `::` or `0.0.0.0`.
+
+```text
 2025-04-14 16:30:18 0 [Note] Starting MariaDB 11.7.2-MariaDB source revision 80067a69feaeb5df30abb1bfaf7d4e713ccbf027 server_uid fHIURoylFP9kr3hyNTbk0ZNMSYE= as process 2988
 2025-04-14 16:30:18 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
 2025-04-14 16:30:18 0 [Note] InnoDB: Number of transaction pools: 1
@@ -88,10 +99,41 @@ PS C:\> mysqld --console
 Version: '11.7.2-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
 ```
 
-### Connect
-```bash
-PS C:\> mysql -u root -p
-Enter password: <blank>
+### Set the root password immediately
+
+In a second terminal, connect to the newly initialized local database:
+
+```powershell
+mysql --host=127.0.0.1 --user=root --password
+```
+
+On this first connection only, press Enter at the password prompt. If the database already has a password, use it instead; do not reset an existing database to a blank password.
+
+At the SQL prompt, replace the placeholder with a strong, unique password (escape any SQL quote characters):
+
+```sql
+ALTER USER CURRENT_USER() IDENTIFIED BY '<UNIQUE_ROOT_PASSWORD>';
+exit;
+```
+
+Do not put actual passwords in this document or in shell command arguments. Reconnect with the same command and enter the new password when prompted.
+
+### Create a separate application account
+
+After reconnecting as root, create a database and an account limited to that database. Replace the password placeholder before executing:
+
+```sql
+CREATE DATABASE app_dev;
+CREATE USER 'app_user'@'127.0.0.1' IDENTIFIED BY '<UNIQUE_APP_PASSWORD>';
+GRANT SELECT, INSERT, UPDATE, DELETE ON app_dev.* TO 'app_user'@'127.0.0.1';
+```
+
+Use this account from the application via `127.0.0.1`, not root. Grant additional privileges only if needed; run schema migrations separately with an appropriately privileged account.
+
+### Verify the secured root connection
+```text
+PS C:\> mysql --host=127.0.0.1 --user=root --password
+Enter password: ********
 Welcome to the MariaDB monitor.  Commands end with ; or \g.
 Your MariaDB connection id is 5
 Server version: 11.7.2-MariaDB mariadb.org binary distribution

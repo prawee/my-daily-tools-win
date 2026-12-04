@@ -2,7 +2,7 @@
 
 ## Finding instance is running with tag name
 ```bash
-PS C:\> aws ec2 describe-instances --filter "Name=tag:Name,Values={{Instance Name}}" --query "Reservations[].Instances[?State.name == 'running'].InstanceId[]" --output text
+PS C:\> aws ec2 describe-instances --filter "Name=tag:Name,Values={{Instance Name}}" --query "Reservations[].Instances[?State.Name == 'running'].InstanceId[]" --output text
 
 or 
 
