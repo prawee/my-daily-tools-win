@@ -1,0 +1,16 @@
+schema: spec-driven
+
+context: |
+  Everyday Knowledge is a Thai-language Markdown knowledge repository.
+  Use Node.js 22 LTS or newer and npm for maintenance scripts.
+  Target layout: knowledge in src/<topic>/, automation in scripts/.
+  Never execute example commands from knowledge notes.
+  Preserve existing note contents during structural migrations.
+  Existing Markdown formatting/lint debt is separate from migration work.
+
+rules:
+  proposal:
+    - Separate structural migration from content cleanup and automation changes.
+  tasks:
+    - Include local-link validation and report checks that were not run.
+    - Do not mark migration or verification complete without execution evidence.

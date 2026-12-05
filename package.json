@@ -4,7 +4,12 @@
   "scripts": {
     "format": "prettier --write \"**/*.md\"",
     "format:check": "prettier --check \"**/*.md\"",
-    "lint:md": "markdownlint-cli2 \"**/*.md\""
+    "lint:md": "markdownlint-cli2 \"**/*.md\"",
+    "docs:migrate": "node scripts/migrate-knowledge.mjs",
+    "docs:index": "node scripts/generate-index.mjs",
+    "docs:index:check": "node scripts/generate-index.mjs --check",
+    "docs:links": "node scripts/check-links.mjs",
+    "check": "npm run format:check && npm run lint:md && npm run docs:links && npm run docs:index:check"
   },
   "devDependencies": {
     "markdownlint-cli2": "^0.18.1",
