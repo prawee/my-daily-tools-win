@@ -1,0 +1,12 @@
+{
+  "config": {
+    "default": true,
+    // Keep long commands, URLs, and terminal output intact.
+    "MD013": false,
+    // Allow repeated section names in command-by-command notes.
+    "MD024": { "siblings_only": true },
+    // Allow <details> and <summary> to collapse lengthy output.
+    "MD033": { "allowed_elements": ["details", "summary"] }
+  },
+  "ignores": ["node_modules/**"]
+}
