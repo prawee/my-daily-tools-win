@@ -6,43 +6,94 @@
 
 <!-- knowledge-index:start -->
 
-### CLI และเครื่องมือบน Windows
+### aws
 
-- [Chocolatey: การติดตั้ง](src/choco/1.install.md)
-- [Nano: ติดตั้งด้วย Chocolatey](src/nano/install-with-choco.md)
-- [Scoop: การติดตั้ง](src/scoop/install.md) · [โน้ตทั้งหมด](src/scoop/)
+- [How to configure of AWS](src/aws/configure.md)
+- [How to describe instances](src/aws/describe-instances.md)
+- [How to checking was i am](src/aws/identity-or-iam.md)
+- [How to using `Session Manager` of AWS](src/aws/session-manager.md)
 
-### Shell และ Git
+### aws-cdk
 
-- [Bash: สคริปต์เบื้องต้น](src/bash/simple.md)
-- [Git: การตั้งค่า](src/git/configure.md)
+- [First step with `AWS CDK`](src/aws-cdk/bootstrap.md)
+- [How to create project with `AWS-CDK`](src/aws-cdk/create-project.md)
+- [How to deploy project with `CDK` to AWS](src/aws-cdk/deploy.md)
+- [How to destroy project with `CDK` from AWS](src/aws-cdk/destroy.md)
+- [How to fix `Prisma` on Lambda stack](src/aws-cdk/fix-prisma-on-lambda.md)
+- [Install `AWS CDK` with scoop](src/aws-cdk/install-cli.md)
+- [How to upgrade `CDK` cli](src/aws-cdk/upgrade-cli.md)
 
-### AWS และการ Deploy
+### bash
 
-- [AWS CLI: การตั้งค่า](src/aws/configure.md)
-- [AWS: Identity และ IAM](src/aws/identity-or-iam.md)
-- [AWS: ดูข้อมูล EC2 instances](src/aws/describe-instances.md)
-- [AWS: Session Manager](src/aws/session-manager.md)
-- [AWS CDK: ติดตั้ง CLI](src/aws-cdk/install-cli.md) → [สร้างโปรเจกต์](src/aws-cdk/create-project.md) → [Bootstrap](src/aws-cdk/bootstrap.md) → [Deploy](src/aws-cdk/deploy.md)
-- [AWS CDK: อัปเกรด CLI](src/aws-cdk/upgrade-cli.md) · [Destroy](src/aws-cdk/destroy.md) · [Prisma บน Lambda](src/aws-cdk/fix-prisma-on-lambda.md)
-- [Serverless: CLI](src/serverless/cli.md) → [สร้างโปรเจกต์](src/serverless/create-project.md) → [อัปเดตและ Deploy](src/serverless/update-deploy.md)
+- [How to write bash script](src/bash/simple.md)
 
-### Docker
+### choco
 
-- [Build image](src/docker/build.md)
-- [Buildx](src/docker/buildx.md)
-- [Push image](src/docker/push.md)
+- [How to install Choco](src/choco/1.install.md)
 
-### Prisma
+### docker
 
-1. [เริ่มต้น](src/prisma/1.start.md)
-2. [คำสั่ง](src/prisma/2.command.md)
-3. [Initialize](src/prisma/3.initialize.md)
-4. [Model](src/prisma/4.model.md)
-5. [Format](src/prisma/5.format.md)
-6. [Push](src/prisma/6.push.md)
-7. [Studio](src/prisma/7.studio.md)
-8. [Seed](src/prisma/8.seed.md)
+- [How to build docker on windows](src/docker/build.md)
+- [How to build docker on windows with `cli-plugins`](src/docker/buildx.md)
+- [How to push image to docker hub](src/docker/push.md)
+
+### git
+
+- [How to configure git in first time](src/git/configure.md)
+
+### nano
+
+- [How to install `nano` with Choco](src/nano/install-with-choco.md)
+
+### prisma
+
+- [How to using `Prisma` on your project](src/prisma/1.start.md)
+- [How to command of `Prisma`](src/prisma/2.command.md)
+- [How to initialize with `Prisma`](src/prisma/3.initialize.md)
+- [How to create model or schema with `Prisma`](src/prisma/4.model.md)
+- [How to management format for `Schema` with `Prisma`](src/prisma/5.format.md)
+- [How to push schema or model to store on your database](src/prisma/6.push.md)
+- [How to look up your database](src/prisma/7.studio.md)
+- [How to seed data with `Prisma`](src/prisma/8.seed.md)
+
+### scoop
+
+- [How to install `AWS` cli](src/scoop/aws-cli.md)
+- [How to installation `bitwarden` command](src/scoop/bitwarden.md)
+- [How to add `Bucket` with scoop](src/scoop/bucket.md)
+- [Install `Bun` cli](src/scoop/bun.md)
+- [How to install `Google Chrome` with scoop](src/scoop/chrome.md)
+- [How to install `DBeaver` with scoop](src/scoop/dbeaver.md)
+- [How to install `Discord` with scoop](src/scoop/discord.md)
+- [How to install Docker binaries with Scoop](src/scoop/docker.md)
+- [How to install `Foxit-pdf-reader` with scoop](src/scoop/foxit-pdf-reader.md)
+- [How to install `Git` with scoop](src/scoop/git.md)
+- [Install `HeidiSQL` with scoop](src/scoop/heidi-sql.md)
+- [How to install scoop cli for windows (like brew)](src/scoop/install.md)
+- [How to installation `lsd` command](src/scoop/lsd.md)
+- [How to install `MariaDB` with scoop](src/scoop/mariadb.md)
+- [How to install `Microsoft Teams` with scoop](src/scoop/microsoft-teams.md)
+- [How to install `Nano` command](src/scoop/nano.md)
+- [How to install Node.js with scoop](src/scoop/node.md)
+- [How to install `Oh My Posh` with scoop](src/scoop/oh-my-posh.md)
+- [How to install `OpenCode` with X64](src/scoop/opencode.md)
+- [How to install `Postman` with scoop](src/scoop/postman.md)
+- [How to install `Serverless` with scoop](src/scoop/serverless.md)
+- [How to install `Steam` with scoop](src/scoop/steam.md)
+- [How to install `Table Plus` with scoop](src/scoop/tableplus.md)
+- [How to uninstall `Scoop` CLI](src/scoop/uninstall-scoop.md)
+- [How to update `scoop` version](src/scoop/update-cli.md)
+- [How to install `UV` with X64](src/scoop/uv.md)
+- [List extension for install on `VSCode`](src/scoop/vscode-extension.md)
+- [Install `VSCode` with scoop](src/scoop/vscode.md)
+- [How to install `Windsurf` with scoop](src/scoop/windsurf.md)
+- [How to install `Yarn` with scoop](src/scoop/yarn.md)
+
+### serverless
+
+- [Serverless command line](src/serverless/cli.md)
+- [How to create first project with `Serverless`](src/serverless/create-project.md)
+- [How to configure node version and re-deploy](src/serverless/update-deploy.md)
 
 <!-- knowledge-index:end -->
 
