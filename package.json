@@ -12,6 +12,7 @@
     "check": "npm run format:check && npm run lint:md && npm run docs:links && npm run docs:index:check"
   },
   "devDependencies": {
+    "@fission-ai/openspec": "^1.15.0",
     "markdownlint-cli2": "^0.18.1",
     "prettier": "^3.6.2"
   }
