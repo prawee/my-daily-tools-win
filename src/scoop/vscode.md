@@ -1,6 +1,7 @@
 # Install `VSCode` with scoop
 
 ## Bucket
+
 ```bash
 PS C:\> scoop bucket
 scoop bucket: cmd '' not supported
@@ -8,6 +9,7 @@ Usage: scoop bucket add|list|known|rm [<args>]
 ```
 
 ## Searching
+
 ```bash
 PS C:\> scoop search vscode
 Results from local buckets...
@@ -18,6 +20,7 @@ winpython 3.12.4.1 main   winvscode.bat | winvscode.bat
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop bucket add versions
 Checking repo... OK
@@ -80,6 +83,7 @@ For file associations, run:
 ```
 
 ## Using it
+
 ```bash
 PS C:\> code-insiders --version
 1.100.0-insider
@@ -89,11 +93,13 @@ PS C:\>
 ```
 
 ### Open current source
+
 ```bash
 PS C:\> code-insiders .
 ```
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall vscode-insiders                          pwsh  17:59:48 
 Uninstalling 'vscode-insiders' (1.100.0-1744347907130).
@@ -107,4 +113,5 @@ PS C:\>
 ```
 
 ## Reference
+
 <https://www.anmalkov.com/blog/use-code-command-to-run-vscode-insiders>

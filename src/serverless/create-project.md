@@ -3,7 +3,9 @@
 Make folder and into it first.
 
 ## Create
+
 ### Initial with `HTTP API`
+
 ```bash
 PS D:\code\try-serverless> serverless
 
@@ -26,6 +28,7 @@ Creating a new serverless project
 ```
 
 ### Define project name with `greet`
+
 ```bash
 PS D:\code\try-serverless> serverless
 
@@ -36,6 +39,7 @@ Creating a new serverless project
 ```
 
 ### Using with serverless framework yes or not (yes) and action login on your browser to authorize
+
 ```bash
 PS D:\code\try-serverless> serverless
 
@@ -50,6 +54,7 @@ Creating a new serverless project
 ```
 
 ### Need to deploy?
+
 ```bash
 PS D:\code\try-serverless> serverless
 
@@ -74,6 +79,7 @@ https://app.serverless.com?client=cli&transactionId=kYXs6ARC0OmvgxUdFfBSq
 ```
 
 ### Deploying
+
 ```bash
 PS D:\code\try-serverless> serverless
 
@@ -117,4 +123,3 @@ serverless invoke    Invoke deployed functions
 serverless --help    Discover more commands
 PS D:\code\try-serverless>
 ```
-

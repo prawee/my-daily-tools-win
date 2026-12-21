@@ -1,6 +1,7 @@
 # How to uninstall `Scoop` CLI
 
 ## Remove it
+
 ```bash
 PS C:\> scoop uninstall scoop
 WARN  This will uninstall Scoop and all the programs that have been installed with Scoop!

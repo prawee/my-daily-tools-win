@@ -1,6 +1,7 @@
 # Install `AWS CDK` with scoop
 
 ## Installation
+
 ```bash
 PS D:\> npm install -g aws-cdk
 
@@ -9,6 +10,7 @@ PS D:\>
 ```
 
 ## Version
+
 ```bash
 PS D:\> cdk --version
 2.1010.0 (build 6b421db)

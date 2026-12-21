@@ -1,6 +1,7 @@
 # How to install `Discord` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search discord
 Results from local buckets...
@@ -18,6 +19,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install discord
 WARN  Purging previous failed installation of discord.

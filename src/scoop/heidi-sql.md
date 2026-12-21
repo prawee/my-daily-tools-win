@@ -1,6 +1,7 @@
 # Install `HeidiSQL` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search heidisql
 Results from local buckets...
@@ -13,6 +14,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install heidisql
 Updating Scoop...
@@ -56,11 +58,13 @@ PS C:\>
 ```
 
 ## Running
+
 ```bash
 PS C:\> heidisql
 ```
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall heidisql
 Uninstalling 'heidisql' (12.10).

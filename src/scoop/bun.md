@@ -1,6 +1,7 @@
 # Install `Bun` cli
 
 ## Searching
+
 ```bash
 PS C:\> scoop search bun
 Results from local buckets...
@@ -20,6 +21,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install bun
 Installing 'bun' (1.2.10) [64bit] from 'main' bucket
@@ -39,6 +41,7 @@ PS C:\>
 ```
 
 ## Checking
+
 ```bash
 PS C:\> bun --version
 1.2.10

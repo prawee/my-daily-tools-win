@@ -1,6 +1,7 @@
 # How to install `Google Chrome` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search googlechrome
 Results from local buckets...
@@ -17,6 +18,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install googlechrome
 Installing 'googlechrome' (135.0.7049.96) [64bit] from 'extras' bucket
@@ -33,7 +35,7 @@ PS C:\>
 ```
 
 ## Running
+
 ```bash
 PS C:\> chrome
 ```
-

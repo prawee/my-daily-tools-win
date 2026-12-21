@@ -1,10 +1,11 @@
 # How to create project with `AWS-CDK`
 
 ```bash
-$ mkdir cdk-app
-$ cd cdk-app
-$ cdk init -l typescript
+mkdir cdk-app
+cd cdk-app
+cdk init -l typescript
 ```
+
 ```bash
 Applying project template app for typescript
 # Welcome to your CDK TypeScript project

@@ -1,6 +1,7 @@
 # How to install `Git` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search git
 Results from local buckets...
@@ -51,6 +52,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install main/git
 Installing '7zip' (24.09) [64bit] from 'main' bucket
@@ -103,6 +105,7 @@ PS C:\>
 ```
 
 ## Using with version
+
 ```bash
 PS C:\> git -v
 git version 2.49.0.windows.1

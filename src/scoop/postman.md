@@ -1,6 +1,7 @@
 # How to install `Postman` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search postman
 Results from local buckets...
@@ -13,6 +14,7 @@ postman9       9.31.0                    versions
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install postman
 Installing 'postman' (11.45.6) [64bit] from 'extras' bucket

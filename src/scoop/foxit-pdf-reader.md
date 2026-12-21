@@ -1,6 +1,7 @@
 # How to install `Foxit-pdf-reader` with scoop
 
 ## Find it
+
 ```bash
 PS C:\> scoop search foxit-pdf-reader
 Results from local buckets...
@@ -11,6 +12,7 @@ foxit-pdf-reader 2025.1.0 extras
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install foxit-pdf-reader
 Updating Scoop...
@@ -53,6 +55,7 @@ Creating shortcut for Foxit PDF Reader (FoxitPDFReader.exe)
 ```
 
 ## Open it
+
 ```bash
 PS C:\> FoxitPDFReader
 ```

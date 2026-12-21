@@ -4,19 +4,24 @@
 
 - [x] Inventory topic folders and review relative Markdown links.
 - [x] Add preview-first migration script and npm entry point.
-- [ ] Run migration preview and review the plan.
+- [x] Run migration preview and review the plan.
 
 ## 2. Migration
 
-- [ ] Run `npm run docs:migrate -- --apply`.
-- [ ] Confirm all ten folders are beneath `src/` and absent from root.
-- [ ] Review version-control diff to confirm note contents are unchanged.
-- [ ] Run `npm run docs:links` and resolve migration-related broken links.
+- [x] Run `npm run docs:migrate -- --apply`.
+- [x] Confirm all ten folders are beneath `src/` and absent from root.
+- [x] Review version-control diff to confirm note contents are unchanged.
+- [x] Run `npm run docs:links` and resolve migration-related broken links.
 
 ## 3. Completion
 
-- [ ] Validate this change with the team's chosen OpenSpec CLI version.
+- [x] Validate this change with the team's chosen OpenSpec CLI version.
 - [ ] Review and archive the change only after migration verification.
 
-The editor session prepared files but could not execute commands or directory
-moves. Unchecked items represent work that has not been verified as complete.
+## Verified state
+
+- All ten topic folders (aws, aws-cdk, bash, choco, docker, git, nano, prisma,
+  scoop, serverless) exist under `src/` and are absent from the repository root.
+- Root README topic links point to `src/` and the generated index is in place.
+- `openspec validate --specs` and `openspec validate --all --strict` passed.
+- `npm run docs:links` passed with zero failures (run by maintainer).

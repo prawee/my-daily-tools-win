@@ -3,13 +3,16 @@
 Open your `Windows PowerShell` with normal mode
 
 ## Installation
+
 ### Into root of C drive
+
 ```bash
 PS C:\Users\ADMIN> cd C:/
 PS C:\>
 ```
 
 ### Put this command (2 line)
+
 ```bash
 PS C:\> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 PS C:\> Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
@@ -18,6 +21,7 @@ Downloading...
 ```
 
 ### Waiting a minute
+
 ```bash
 Creating shim...
 Adding ~\scoop\shims to your path.
@@ -27,6 +31,7 @@ PS C:\>
 ```
 
 ## Version
+
 ```bash
 PS C:\> scoop -V | scoop --version | scoop -v
 
@@ -40,6 +45,7 @@ PS C:\>
 ```
 
 ## List
+
 ```bash
 PS C:\> scoop list
 There aren't any apps installed.
@@ -47,6 +53,7 @@ PS C:\>
 ```
 
 ## Available commands
+
 ```bash
 PS C:\> scoop
 
@@ -89,7 +96,3 @@ which      Locate a shim/executable (similar to 'which' on ...
 
 PS C:\>
 ```
-
-
-
-

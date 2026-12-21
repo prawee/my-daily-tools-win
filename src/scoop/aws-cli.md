@@ -1,6 +1,7 @@
 # How to install `AWS` cli
 
-## Searching 
+## Searching
+
 ```bash
 PS C:\> scoop search aws
 Results from local buckets...
@@ -24,6 +25,7 @@ PS C:\>
 ```
 
 ## Install
+
 ```bash
 PS C:\> scoop install aws
 Updating Scoop...
@@ -55,6 +57,7 @@ PS C:\>
 ```
 
 ## Checking
+
 ```bash
 PS C:\> aws --version
 aws-cli/2.26.1 Python/3.13.2 Windows/10 exe/AMD64
@@ -62,6 +65,7 @@ PS C:\>
 ```
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall aws
 Uninstalling 'aws' (2.26.2).

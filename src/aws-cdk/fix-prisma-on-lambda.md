@@ -1,6 +1,7 @@
 # How to fix `Prisma` on Lambda stack
 
 ## Error with `Binary target`
+
 ```bash
 {
     "errorType": "Runtime.UnhandledPromiseRejection",
@@ -61,21 +62,23 @@
 }
 ```
 
-### Fix 
+### Fix
+
 ```bash
 nano prisma/schema.prisma
 ```
+
 ```bash
 generator client {
   ...
   binaryTargets = ["native", "rhel-openssl-3.0.x"]
 }
 ```
+
 ```bash
 npx prisma generate
 ```
 
-
-
 ## Reference
+
 <https://www.prisma.io/docs/orm/prisma-client/deployment/serverless/deploy-to-aws-lambda>

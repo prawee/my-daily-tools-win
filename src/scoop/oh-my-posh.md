@@ -1,6 +1,7 @@
 # How to install `Oh My Posh` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search oh-my-posh
 Results from local buckets...
@@ -14,6 +15,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install main/oh-my-posh
 Updating Scoop...
@@ -50,6 +52,7 @@ PS C:\>
 ```
 
 ## Running
+
 ```bash
 PS C:\> oh-my-posh version
 25.13.0
@@ -57,12 +60,14 @@ PS C:\>
 ```
 
 ## Install Font
+
 ```bash
 PS C:\> oh-my-posh font install
 
     ⣟  Installing Meslo
 ```
-```bash 
+
+```bash
     Successfully installed Meslo 🚀
 
     The following font families are now available for configuration:
@@ -90,14 +95,17 @@ PS C:\>
 ```
 
 ## Profile
+
 ### Path
+
 ```bash
 PS C:\> $profile
 C:\Users\Admin\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
-PS C:\> 
+PS C:\>
 ```
 
 ### Edit
+
 ```bash
 PS C:\> code $profile
 PS C:\>
@@ -107,11 +115,12 @@ PS C:\>
 oh-my-posh init pwsh --config 'https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/jandedobbeleer.omp.json' | Invoke-Expression
 ```
 
-## Running
+## Restart the terminal
 
 Close `Terminal` and open it again
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall oh-my-posh                                pwsh  18:03:48 
 Uninstalling 'oh-my-posh' (25.13.0).

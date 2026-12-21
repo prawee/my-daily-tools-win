@@ -1,6 +1,7 @@
-# How to checking was i am 
+# How to checking was i am
 
 ## Recheck `caller` after configured
+
 ```bash
 PS C:\> aws sts get-caller-identity
 {
@@ -13,6 +14,7 @@ PS C:\>
 ```
 
 ## Get identity with profile
+
 ```bash
 PS C:\> aws sts get-caller-identity --profile staging
 {

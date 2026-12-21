@@ -1,6 +1,7 @@
 # How to install `DBeaver` with scoop
 
 ## Finding
+
 ```bash
 PS C:\> scoop search dbeaver
 Results from local buckets...
@@ -14,6 +15,7 @@ PS C:\>
 ```
 
 ## Install
+
 ```bash
 PS C:\> scoop install dbeaver
 Installing 'dbeaver' (25.0.2) [64bit] from 'extras' bucket

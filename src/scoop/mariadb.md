@@ -1,6 +1,7 @@
 # How to install `MariaDB` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search mariadb
 Results from local buckets...
@@ -14,11 +15,13 @@ PS C:\>
 ```
 
 ## Install
+
 ```bash
 PS C:\> scoop install mariadb
 Installing 'mariadb' (11.7.2) [64bit] from 'main' bucket
 mariadb-11.7.2-winx64.zip (87.9 MB) [====================================>                               ]  23%
 ```
+
 ```bash
 Checking hash of mariadb-11.7.2-winx64.zip ... ok.=============================================================================================] 100%
 Extracting mariadb-11.7.2-winx64.zip ... done.
@@ -131,6 +134,7 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON app_dev.* TO 'app_user'@'127.0.0.1';
 Use this account from the application via `127.0.0.1`, not root. Grant additional privileges only if needed; run schema migrations separately with an appropriately privileged account.
 
 ### Verify the secured root connection
+
 ```text
 PS C:\> mysql --host=127.0.0.1 --user=root --password
 Enter password: ********
@@ -146,6 +150,7 @@ MariaDB [(none)]>
 ```
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall mariadb
 Uninstalling 'mariadb' (11.7.2).

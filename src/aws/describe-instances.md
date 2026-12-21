@@ -1,26 +1,30 @@
 # How to describe instances
 
 ## Finding instance is running with tag name
+
 ```bash
 PS C:\> aws ec2 describe-instances --filter "Name=tag:Name,Values={{Instance Name}}" --query "Reservations[].Instances[?State.Name == 'running'].InstanceId[]" --output text
 
-or 
+or
 
 PS C:\> aws ec2 describe-instances --filter "Name=tag:Name,Values={{Instance Name}}" --output json
 ```
 
 ## Start session
+
 ```bash
 PS C:\> aws ssm start-session --target {{InstancesID}} --document-name AWS-StartPortForwardingSessionToRemoteHost --parameters host="{{InstanceName}}.xxxxx.ap-southeast-7.rds.amazonaws.com",portNumber="3306",localPortNumber="3306"
 ```
 
 ### Error
+
 ```bash
 SessionManagerPlugin is not found. Please refer to SessionManager Documentation here: http://docs.aws.amazon.com/console/systems-manager/session-manager-plugin-not-found
 PS C:\>
 ```
 
 ### How to fix
+
 ```bash
 PS C:\> scoop search aws
 Results from local buckets...
@@ -71,6 +75,7 @@ PS C:\>
 ```
 
 ## Try it again
+
 ```bash
 PS C:\> aws ssm start-session --target {{InstancesID}} --document-name AWS-StartPortForwardingSessionToRemoteHost --parameters host="{{InstanceName}}.xxxxx.ap-southeast-7.rds.amazonaws.com",portNumber="3306",localPortNumber="3306"
 ```
@@ -83,6 +88,7 @@ Connection accepted for session [pxxxx.won-gzgpsxxxxxxxxxxxxxxxxxxxxxxx]
 ```
 
 ## Test to connect
+
 ```bash
 PS C:\> mysql -h 127.0.0.1 -P 3306 -u {{user_name}} -D {{db_name}} -p
 Enter password: *************

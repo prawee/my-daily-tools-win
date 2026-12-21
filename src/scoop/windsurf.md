@@ -1,6 +1,7 @@
 # How to install `Windsurf` with scoop
 
 ## Finding
+
 ```bash
 PS C:\> scoop search windsurf
 Results from local buckets...
@@ -11,6 +12,7 @@ windsurf 1.10.5  extras
 ```
 
 ## Install
+
 ```bash
 PS C:\> scoop install extras/windsurf
 Installing 'windsurf' (1.10.5) [64bit] from 'extras' bucket

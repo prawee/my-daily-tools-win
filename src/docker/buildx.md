@@ -1,9 +1,11 @@
 # How to build docker on windows with `cli-plugins`
 
 ## Required
+
 - source code
 
 ## Build with `buildx`
+
 ```bash
 PS D:\code\try-hono> docker buildx build -t prawee/hono:0.0.2 .
 [+] Building 1.4s (10/10) FINISHED                                                                 docker:desktop-linux
@@ -31,6 +33,7 @@ PS D:\code\try-hono> docker buildx build -t prawee/hono:0.0.2 .
 ```
 
 ## Image
+
 ```bash
 PS D:\code\try-hono> docker images
 REPOSITORY    TAG       IMAGE ID       CREATED         SIZE

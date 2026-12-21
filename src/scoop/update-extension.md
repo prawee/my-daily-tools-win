@@ -1,6 +1,7 @@
 # How to update `scoop` extension
 
 ## Update one
+
 ```bash
 PS C:\> scoop update bitwarden
 ```

@@ -1,9 +1,11 @@
 # How to installation `bitwarden` command
 
 ## Via Scoop
+
 ```sh
 scoop search bitwarden
 ```
+
 ```sh
 Results from local buckets...
 
@@ -15,9 +17,11 @@ bitwarden                     2026.10.1 extras
 ```
 
 ## Installation
+
 ```sh
 scoop install bitwarden
 ```
+
 ```bash
 Installing 'bitwarden' (2026.10.1) [64bit] from 'extras' bucket
 Bitwarden-Portable-2026.10.1.exe (327.1 MB) [================================================================================================================================] 100%
@@ -32,6 +36,7 @@ Persisting bitwarden-appdata
 ```
 
 ## Using
+
 ```bash
 bitwarden
 ```

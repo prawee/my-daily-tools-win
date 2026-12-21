@@ -1,0 +1,6 @@
+# Generated OpenSpec integrations only
+.agents/skills/openspec-*/SKILL.md
+.claude/skills/openspec-*/SKILL.md
+.opencode/skills/openspec-*/SKILL.md
+.claude/commands/opsx/*.md
+.opencode/commands/opsx-*.md

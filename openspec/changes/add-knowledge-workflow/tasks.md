@@ -9,7 +9,7 @@
 
 ## 2. Verification after migration
 
-- [ ] Confirm `restructure-knowledge` migration is complete.
+- [x] Confirm `restructure-knowledge` migration is complete.
 - [ ] Run `npm run docs:index` twice and confirm the second run changes nothing.
 - [ ] Confirm README outside the marker region is unchanged.
 - [ ] Run `npm run docs:links` and `npm run docs:index:check`.
@@ -18,8 +18,17 @@
 
 ## 3. Tool integration
 
-- [ ] Select an AI tool and configure skill discovery using its supported mechanism.
-- [ ] Validate changes using the selected OpenSpec CLI version.
+- [x] Select an AI tool and configure skill discovery using its supported mechanism.
+- [x] Validate changes using the selected OpenSpec CLI version.
 - [ ] Review and archive only after verification.
 
-No shell commands or runtime tests were executed in the editor session.
+## Verified state
+
+- Migration is complete: all ten topic folders are under `src/` and absent from root.
+- `skills/knowledge-maintenance/SKILL.md` exists as the agent-neutral guide.
+  A copy is installed at `.agents/skills/knowledge-maintenance/SKILL.md`.
+  Mittr Code successfully loaded `knowledge-maintenance` by name via `load_skill`.
+- README lists all 34 Scoop notes after adding the four missing entries.
+  The npm freshness and link checks still need a post-edit run.
+- `openspec validate --all --strict` passed.
+- `npm run docs:links` passed with zero failures (run by maintainer).

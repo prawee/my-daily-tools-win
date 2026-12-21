@@ -1,12 +1,14 @@
 # How to install Node.js with scoop
 
 ## Checking
+
 ```bash
 PS C:\> node -v
 v16.12.0
 ```
 
 ## Searching
+
 ```bash
 PS C:\> scoop search node
 Results from local buckets...
@@ -42,6 +44,7 @@ PS C:\>
 ```
 
 ## Install Node with some version
+
 ```bash
 PS C:\> scoop install versions/nodejs20
 Installing 'nodejs20' (20.19.0) [64bit] from 'versions' bucket
@@ -59,6 +62,7 @@ PS C:\>
 ```
 
 ## Checking again
+
 ```bash
 PS C:\> node -v
 v20.19.0
@@ -66,6 +70,7 @@ PS C:\>
 ```
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall nodejs20
 Uninstalling 'nodejs20' (20.19.0).

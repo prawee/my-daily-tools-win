@@ -1,6 +1,7 @@
 # How to install `Steam` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search steam
 Results from local buckets...
@@ -21,6 +22,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install steam
 Updating Scoop...
@@ -123,6 +125,7 @@ PS C:\>
 ```
 
 ## Running
+
 ```bash
 PS C:\> steam
 PS C:\>

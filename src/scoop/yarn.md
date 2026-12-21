@@ -1,6 +1,7 @@
 # How to install `Yarn` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search yarn
 Results from local buckets...
@@ -14,6 +15,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install yarn
 Installing 'yarn' (1.22.22) [64bit] from 'main' bucket
@@ -45,6 +47,7 @@ PS C:\>
 ```
 
 ## Running with version
+
 ```bash
 PS C:\> yarn -v
 1.22.22

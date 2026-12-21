@@ -1,6 +1,7 @@
 # How to install `Microsoft Teams` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search microsoft-teams
 Results from other known buckets...
@@ -15,7 +16,9 @@ PS C:\>
 ```
 
 ## Recheck bucket
+
 ### List bucket
+
 ```bash
 PS C:\> scoop bucket list
 
@@ -28,6 +31,7 @@ PS C:\>
 ```
 
 ### Add bucket
+
 ```bash
 PS C:\> scoop bucket add extras
 Checking repo... OK
@@ -36,6 +40,7 @@ PS C:\>
 ```
 
 ### List bucket again
+
 ```bash
 PS C:\> scoop bucket list
 
@@ -49,6 +54,7 @@ PS C:\>
 ```
 
 ## Install
+
 ```bash
 PS C:\> scoop install extras/microsoft-teams
 Installing 'microsoft-teams' (1.8.00.8769) [64bit] from 'extras' bucket
@@ -64,9 +70,10 @@ Running post_install script...done.
 PS C:\>
 ```
 
-***not working ***
+This method did not work.
 
 ## Uninstall
+
 ```bash
 PS C:\> scoop uninstall microsoft-teams
 Uninstalling 'microsoft-teams' (1.8.00.8769).

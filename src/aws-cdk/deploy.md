@@ -1,8 +1,9 @@
 # How to deploy project with `CDK` to AWS
 
 ```bash
-$ cdk deploy
+cdk deploy
 ```
+
 ```bash
 ✨  Synthesis time: 8.62s
 
@@ -14,10 +15,10 @@ CdkAppStack: deploying... [1/1]
 CdkAppStack: creating CloudFormation changeset...
 CdkAppStack | 0/2 | 16:39:32 | REVIEW_IN_PROGRESS   | AWS::CloudFormation::Stack | CdkAppStack User Initiated
 CdkAppStack | 0/2 | 16:39:38 | CREATE_IN_PROGRESS   | AWS::CloudFormation::Stack | CdkAppStack User Initiated
-CdkAppStack | 0/2 | 16:39:40 | CREATE_IN_PROGRESS   | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+CdkAppStack | 0/2 | 16:39:40 | CREATE_IN_PROGRESS   | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata)
 CdkAppStack | 0/2 | 16:39:41 | CREATE_IN_PROGRESS   | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) Resource creation Initiated
-CdkAppStack | 1/2 | 16:39:41 | CREATE_COMPLETE      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
-CdkAppStack | 2/2 | 16:39:42 | CREATE_COMPLETE      | AWS::CloudFormation::Stack | CdkAppStack 
+CdkAppStack | 1/2 | 16:39:41 | CREATE_COMPLETE      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata)
+CdkAppStack | 2/2 | 16:39:42 | CREATE_COMPLETE      | AWS::CloudFormation::Stack | CdkAppStack
 
  ✅  CdkAppStack
 
@@ -30,6 +31,7 @@ arn:aws:cloudformation:ap-southeast-1:195608******:stack/CdkAppStack/dc3e1e70-20
 ```
 
 ## Succes case
+
 ```bash
 Bundling asset HonoStack/lambda/Code/Stage...
 
@@ -50,10 +52,10 @@ HonoStack: success: Published lambda/Code (1956086xxxxxx-ap-southeast-1)
 HonoStack: deploying... [1/1]
 HonoStack: creating CloudFormation changeset...
 HonoStack | 0/9 | 00:09:49 | UPDATE_IN_PROGRESS   | AWS::CloudFormation::Stack  | HonoStack User Initiated
-HonoStack | 0/9 | 00:09:53 | UPDATE_IN_PROGRESS   | AWS::Lambda::Function       | lambda (lambda8B5974B5) 
-HonoStack | 1/9 | 00:10:00 | UPDATE_COMPLETE      | AWS::Lambda::Function       | lambda (lambda8B5974B5) 
-HonoStack | 2/9 | 00:10:03 | UPDATE_COMPLETE_CLEA | AWS::CloudFormation::Stack  | HonoStack 
-HonoStack | 3/9 | 00:10:03 | UPDATE_COMPLETE      | AWS::CloudFormation::Stack  | HonoStack 
+HonoStack | 0/9 | 00:09:53 | UPDATE_IN_PROGRESS   | AWS::Lambda::Function       | lambda (lambda8B5974B5)
+HonoStack | 1/9 | 00:10:00 | UPDATE_COMPLETE      | AWS::Lambda::Function       | lambda (lambda8B5974B5)
+HonoStack | 2/9 | 00:10:03 | UPDATE_COMPLETE_CLEA | AWS::CloudFormation::Stack  | HonoStack
+HonoStack | 3/9 | 00:10:03 | UPDATE_COMPLETE      | AWS::CloudFormation::Stack  | HonoStack
 
  ✅  HonoStack
 
@@ -69,6 +71,7 @@ arn:aws:cloudformation:ap-southeast-1:1956086xxxxxx:stack/HonoStack/1e5c3c90-22b
 ```
 
 ## Deploy with options
+
 ```bash
-$ cdk deploy --require-approval never
+cdk deploy --require-approval never
 ```

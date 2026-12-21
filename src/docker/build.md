@@ -1,9 +1,11 @@
 # How to build docker on windows
 
 ## Required
+
 - source code
 
 ## Build
+
 ```bash
 PS D:\code\try-hono> docker build -t prawee/hono:0.0.1 .
 [+] Building 15.9s (10/10) FINISHED                                                                                                                                                         docker:desktop-linux
@@ -32,17 +34,18 @@ PS D:\code\try-hono> docker build -t prawee/hono:0.0.1 .
  => [3/5] COPY . .                                                                                                                                                                                          0.6s
  => [4/5] RUN bun install                                                                                                                                                                                   1.1s
  => [5/5] RUN bun run build                                                                                                                                                                                 2.2s
- => exporting to image                                                                                                                                                                                      2.6s 
- => => exporting layers                                                                                                                                                                                     1.8s 
+ => exporting to image                                                                                                                                                                                      2.6s
+ => => exporting layers                                                                                                                                                                                     1.8s
  => => exporting manifest sha256:7b05011095af39fa790d983edb4ee731e019e7bbd0a8e0100c6cf458eb91aea0                                                                                                           0.0s
  => => exporting config sha256:abf77ea1eecfcf95b9cd9f88acd2b079c847a998158e1c9ec724ad7db3bc8385                                                                                                             0.0s
  => => exporting attestation manifest sha256:8f66b76424f08b9a27d6f4d97ae908a52b9a9451640ab5cab8d6a9c3e3fbc6b9                                                                                               0.0s
  => => exporting manifest list sha256:1e96837bde55daaf8e74c9add7ee2ab974a949ad9b225ce6014d1964412cc0ba                                                                                                      0.0s
  => => naming to docker.io/prawee/hono:0.0.1                                                                                                                                                                0.0s
- => => unpacking to docker.io/prawee/hono:0.0.1 
+ => => unpacking to docker.io/prawee/hono:0.0.1
 ```
 
 ## Result with `docker images`
+
 ```bash
 PS D:\code\try-hono> docker images
 REPOSITORY    TAG       IMAGE ID       CREATED         SIZE

@@ -58,11 +58,13 @@
 
 ### scoop
 
+- [How to install `Antigravity IDE`](src/scoop/antigravity-ide.md)
 - [How to install `AWS` cli](src/scoop/aws-cli.md)
 - [How to installation `bitwarden` command](src/scoop/bitwarden.md)
 - [How to add `Bucket` with scoop](src/scoop/bucket.md)
 - [Install `Bun` cli](src/scoop/bun.md)
 - [How to install `Google Chrome` with scoop](src/scoop/chrome.md)
+- [How to `Cleanup` old version](src/scoop/cleanup.md)
 - [How to install `DBeaver` with scoop](src/scoop/dbeaver.md)
 - [How to install `Discord` with scoop](src/scoop/discord.md)
 - [How to install Docker binaries with Scoop](src/scoop/docker.md)
@@ -77,12 +79,14 @@
 - [How to install Node.js with scoop](src/scoop/node.md)
 - [How to install `Oh My Posh` with scoop](src/scoop/oh-my-posh.md)
 - [How to install `OpenCode` with X64](src/scoop/opencode.md)
+- [How to installation `OpenCode2`](src/scoop/opencode2.md)
 - [How to install `Postman` with scoop](src/scoop/postman.md)
 - [How to install `Serverless` with scoop](src/scoop/serverless.md)
 - [How to install `Steam` with scoop](src/scoop/steam.md)
 - [How to install `Table Plus` with scoop](src/scoop/tableplus.md)
 - [How to uninstall `Scoop` CLI](src/scoop/uninstall-scoop.md)
 - [How to update `scoop` version](src/scoop/update-cli.md)
+- [How to update `scoop` extension](src/scoop/update-extension.md)
 - [How to install `UV` with X64](src/scoop/uv.md)
 - [List extension for install on `VSCode`](src/scoop/vscode-extension.md)
 - [Install `VSCode` with scoop](src/scoop/vscode.md)
@@ -105,11 +109,11 @@
 npm install
 ```
 
-| คำสั่ง | หน้าที่ |
-| --- | --- |
-| `npm run format:check` | ตรวจรูปแบบ Markdown ด้วย Prettier โดยไม่แก้ไฟล์ |
-| `npm run format` | จัดรูปแบบไฟล์ Markdown ทั้ง repo |
-| `npm run lint:md` | ตรวจหัวข้อ รายการ และ code block ด้วย markdownlint |
+| คำสั่ง                   | หน้าที่                                            |
+| ---------------------- | ----------------------------------------------- |
+| `npm run format:check` | ตรวจรูปแบบ Markdown ด้วย Prettier โดยไม่แก้ไฟล์      |
+| `npm run format`       | จัดรูปแบบไฟล์ Markdown ทั้ง repo                     |
+| `npm run lint:md`      | ตรวจหัวข้อ รายการ และ code block ด้วย markdownlint |
 
 เอกสารเดิมยังไม่ได้จัดรูปแบบทั้ง repo การตรวจครั้งแรกจึงอาจพบรายการที่ต้องแก้
 Prettier ใช้จัดรูปแบบ ส่วน markdownlint ตรวจโครงสร้าง จึงอาจต้องแก้บางรายการด้วยตนเอง

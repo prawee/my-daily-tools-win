@@ -1,6 +1,7 @@
 # How to update `scoop` version
 
 ## Update
+
 ```bash
 PS C:\> scoop update
 ```

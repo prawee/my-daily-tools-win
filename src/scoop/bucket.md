@@ -1,6 +1,7 @@
 # How to add `Bucket` with scoop
 
 ## Versions
+
 ```bash
 PS C:\> scoop bucket add versions
 Checking repo... OK
@@ -9,6 +10,7 @@ PS C:\>
 ```
 
 ## Extras
+
 ```bash
 PS C:\> scoop bucket add extras
 Checking repo... OK

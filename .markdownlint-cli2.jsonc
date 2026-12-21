@@ -8,5 +8,13 @@
     // Allow <details> and <summary> to collapse lengthy output.
     "MD033": { "allowed_elements": ["details", "summary"] }
   },
-  "ignores": ["node_modules/**"]
+  "ignores": [
+    "node_modules/**",
+    // Generated OpenSpec integrations only
+    ".agents/skills/openspec-*/SKILL.md",
+    ".claude/skills/openspec-*/SKILL.md",
+    ".opencode/skills/openspec-*/SKILL.md",
+    ".claude/commands/opsx/*.md",
+    ".opencode/commands/opsx-*.md"
+  ]
 }

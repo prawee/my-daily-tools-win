@@ -1,6 +1,7 @@
 # How to upgrade `CDK` cli
 
 ## Upgrade
+
 ```bash
 PS D:\code> npm install -g aws-cdk@latest
 

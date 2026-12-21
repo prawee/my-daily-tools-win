@@ -1,6 +1,7 @@
 # How to install `Serverless` with scoop
 
 ## Searching
+
 ```bash
 PS C:\> scoop search serverless
 Results from local buckets...
@@ -14,6 +15,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install serverless
 Updating Scoop...
@@ -49,6 +51,7 @@ PS C:\>
 ```
 
 ## Version
+
 ```bash
 PS C:\> serverless --version
 Framework Core: 3.39.0 (standalone)
@@ -59,4 +62,5 @@ PS C:\>
 ```
 
 ## Note
+
 Can be another install with `npm install -g serverless`

@@ -3,6 +3,7 @@
 This installs the Docker CLI and the Windows-container daemon, not Docker Desktop. It does not set up a Linux-container backend. The `desktop-linux` examples in [docker/build.md](../docker/build.md) and [docker/buildx.md](../docker/buildx.md) require Docker Desktop configured for Linux containers, or another suitable Linux Docker engine.
 
 ## Searching
+
 ```bash
 PS C:\> scoop search docker
 Results from local buckets...
@@ -25,6 +26,7 @@ PS C:\>
 ```
 
 ## Installation
+
 ```bash
 PS C:\> scoop install docker
 Installing 'docker' (28.1.1) [64bit] from 'main' bucket
@@ -45,6 +47,7 @@ PS C:\>
 ```
 
 ## Version
+
 ```bash
 PS C:\> docker --version
 Docker version 28.1.1, build 4eba377

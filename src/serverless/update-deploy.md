@@ -1,11 +1,12 @@
 # How to configure node version and re-deploy
 
 ## Update `serverless.yml` configure with node from `nodejs18.x` to `nodejs22.x`
+
 ```yaml
 org: prawee
 app: greet
 service: greet
-frameworkVersion: '3'
+frameworkVersion: "3"
 
 provider:
   name: aws
@@ -21,6 +22,7 @@ functions:
 ```
 
 ## Re deploy
+
 ```bash
 PS D:\code\try-serverless\greet> serverless deploy
 
